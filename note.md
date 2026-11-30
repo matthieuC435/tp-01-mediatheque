@@ -33,3 +33,9 @@ et JUnit les désactives car pas de postgreSQL
 - Injecté clock et surcharger constructeur pour en avoir un dédier au test
 - Supprimer les LocalDate.now() dans les test  et fixé une date fix en dur
 - Ajouter le test un_livre_emprunte_un_lundi_est_reporte_au_mardi() avec une horloge figé comme les autres test
+
+# MED-104
+
+## VRAI SQL
+
+- Un postgres est préférable à une base en mémoire car elle ne posséde pas gestion des contraintes transactionnel de POStgre
