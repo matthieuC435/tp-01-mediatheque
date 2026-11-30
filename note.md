@@ -17,3 +17,19 @@ et JUnit les désactives car pas de postgreSQL
 
 - `GrilleTarifaireTest` échouait avec `IllegalStateException: Configuration introuvable dans le classpath : /penalites.properties` car le fichier `Penalites.properties` avait une majuscule ce que tolère windows mais le core ubuntu utiliser dans la ci le rejette.
 
+# MED-103
+
+## Tableau
+
+| L'emprunt a lieu le… | Date de retour calculée par le service | Date attendue par le test | Vert ou rouge ? |
+|---|---|---|---|
+| jeudi 26 novembre 2026 | jeudi 17 décembre 2026 | jeudi 17 décembre 2026 | Vert |
+| lundi 23 novembre 2026 | mardi 15 décembre 2026 | lundi 14 décembre 2026 | Rouge |
+
+## Ajouter Clock fix bug du lundi
+
+## Ajouter la dépendance Clock
+
+- Injecté clock et surcharger constructeur pour en avoir un dédier au test
+- Supprimer les LocalDate.now() dans les test  et fixé une date fix en dur
+- Ajouter le test un_livre_emprunte_un_lundi_est_reporte_au_mardi() avec une horloge figé comme les autres test
