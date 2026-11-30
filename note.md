@@ -16,3 +16,4 @@ et JUnit les désactives car pas de postgreSQL
 ## Erreur trouvé dans le repo
 
 - `GrilleTarifaireTest` échouait avec `IllegalStateException: Configuration introuvable dans le classpath : /penalites.properties` car le fichier `Penalites.properties` avait une majuscule ce que tolère windows mais le core ubuntu utiliser dans la ci le rejette.
+
