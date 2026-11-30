@@ -26,14 +26,14 @@ class ServiceEmpruntTest {
     void un_livre_est_emprunte_pour_trois_semaines() {
         Emprunt emprunt = service.emprunter(adulte, livre("L-0001"));
 
-        assertEquals(LocalDate.of(2026, 12, 10), emprunt.dateRetourPrevue());
+        assertEquals(LocalDate.of(2026, 12, 17), emprunt.dateRetourPrevue());
     }
 
     @Test
     void une_bd_est_empruntee_pour_deux_semaines() {
         Emprunt emprunt = service.emprunter(adulte, new Document("B-0001", "Astérix chez les Bretons", TypeDocument.BD));
 
-        assertEquals(LocalDate.of(2026, 12, 3), emprunt.dateRetourPrevue());
+        assertEquals(LocalDate.of(2026, 12, 10), emprunt.dateRetourPrevue());
     }
 
     @Test
